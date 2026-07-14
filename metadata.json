@@ -1,0 +1,6 @@
+{
+  "name": "TriageAI",
+  "description": "An AI-powered emergency medical symptom triage and guidance platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
